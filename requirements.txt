@@ -1,0 +1,8 @@
+faster-whisper
+sounddevice
+numpy
+piper-tts
+pathvalidate
+sentence-transformers
+faiss-cpu
+requests
